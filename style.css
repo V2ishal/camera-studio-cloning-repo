@@ -1,0 +1,11 @@
+/* ====== Modern Industry-Level Sidebar CSS ====== */
+
+/* Google Font already imported in HTML */
+:root {
+  --bg-color: #0d1117;
+  --sidebar-color: #161b22;
+  --text-color: #e6edf3;
+  --accent-color: #00bcd4;
+  --hover-bg: #21262d;
+  --transition-speed: 0.3s; 
+}
