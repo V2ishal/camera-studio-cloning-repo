@@ -22,6 +22,12 @@ body {
   /* overflow-x:hidden; */
   border:5px solid white;
 }
+.main_box {
+  position:relative;
+  min-height:100vh;
+  border:5px solid green;
+  /* background-color: red; */
+}
 html{
   border:5px solid rgb(255, 64, 0)
 }
