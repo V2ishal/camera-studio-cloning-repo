@@ -44,6 +44,40 @@ body {
   z-index:100;
   box-shadow: 3px 0 10px rgba(0, 0, 0, 0.2);
 }
+/* ==== Checkbox Toggle ==== */
+#check {
+  display:none;
+}
+#check:checked ~ .sidebar_menu {
+  left: 0;
+}
+#check:checked ~ .btn_one {
+  opacity:0;
+  pointer-events: none;
+}
+/* ==== Open Button ==== */
+.btn_one {
+  position:absolute;
+  left:20px;
+  top:20px;
+  font-size:1.8rem;
+  color:var(--text-color);
+  cursor:pointer;
+  transition:opacity var(--transition-speed);
+}
+/* ==== Close Button ==== */
+.btn_two {
+  position:absolute;
+  top:20px;
+  right:20px;
+  font-size:1.6rem;
+  cursor:pointer;
+}
+/* ==== Logo ====*/
+.logo {
+  padding:25px 20px;
+  border-bottom:1px solid #2b313a;
+}
 html{
   border:5px solid rgb(255, 64, 0);
 }
