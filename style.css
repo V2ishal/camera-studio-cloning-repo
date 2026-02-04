@@ -127,6 +127,9 @@ body {
   margin:0px 10px;
   transition: color var(--transition-speed);
 }
+.social_media a:hover {
+  color: var(--accent-color);
+}
 
 html{
   border:5px solid rgb(255, 64, 0);
