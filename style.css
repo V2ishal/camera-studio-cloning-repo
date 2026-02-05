@@ -19,21 +19,17 @@ body {
   background-color:var(--bg-color);
   color:var(--text-color);
   height:100vh;
-  /* overflow-x:hidden; */
-  border:5px solid white;
+  overflow-x:hidden;
 }
 .main_box {
   position:relative;
   min-height:100vh;
-  border:5px solid green;
-  /* background-color: red; */
 }
 /* ==== Sidebar Menu ==== */
 .sidebar_menu{
-  border:2px solid white;
   position:fixed;
   top:0px;
-  left:0px;
+  left:-260px;
   width:260px;
   height:100%;
   background:var(--sidebar-color);
@@ -49,7 +45,7 @@ body {
   display:none;
 }
 #check:checked ~ .sidebar_menu {
-  left: 0;
+  left:0px;
 }
 #check:checked ~ .btn_one {
   opacity:0;
@@ -64,6 +60,7 @@ body {
   color:var(--text-color);
   cursor:pointer;
   transition:opacity var(--transition-speed);
+  z-index:200;
 }
 /* ==== Close Button ==== */
 .btn_two {
@@ -87,7 +84,6 @@ body {
 }
 .menu{
   margin-top:20px;
-  border: 5px solid white;
   flex:1;
 }
 .menu ul {
@@ -116,12 +112,11 @@ body {
   
 }
 .social_media{
-  border:3px solid red;
   padding:15px 0;
   text-align:center;
+  border-top: 1px solid #2b313a;
 }
 .social_media a {
-  border: 3px solid yellow;
   color:var(--text-color);
   font-size:1.3rem;
   margin:0px 10px;
@@ -130,7 +125,15 @@ body {
 .social_media a:hover {
   color: var(--accent-color);
 }
-
-html{
-  border:5px solid rgb(255, 64, 0);
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+  .sidebar_menu {
+    width: 220px;
+  }
+  .menu ul li a {
+    font-size: 0.9rem;
+  }
+  .logo a {
+    font-size: 1.2rem;
+  }
 }
